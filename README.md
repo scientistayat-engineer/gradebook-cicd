@@ -15,7 +15,7 @@
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 ![Made with love](https://img.shields.io/badge/Made_with-❤-ef4444?style=flat-square)
 
-[**🚀 Live Demo**](https://YOUR-APP.vercel.app) · [**📂 Repository**](https://github.com/scientistayat-engineer/gradebook-cicd) · [**⚙️ Actions**](https://github.com/scientistayat-engineer/gradebook-cicd/actions)
+[**🚀 Live Demo**](https://gradebook-cicd.vercel.app) · [**📂 Repository**](https://github.com/scientistayat-engineer/gradebook-cicd) · [**⚙️ Actions**](https://github.com/scientistayat-engineer/gradebook-cicd/actions)
 
 </div>
 
